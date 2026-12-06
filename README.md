@@ -1,1 +1,1 @@
-Designed and implemented a distributed ticket booking platform using microservices, addressing concurrent seat reservations, strong consistency, payment idempotency, and failure recovery.
+A personal learning project focused on designing and implementing a distributed ticket booking platform. The project explores microservice architecture, strong consistency, concurrent seat reservations, reliable payment workflows, and fault tolerance.
