@@ -1,0 +1,1 @@
+Designed and implemented a distributed ticket booking platform using microservices, addressing concurrent seat reservations, strong consistency, payment idempotency, and failure recovery.
